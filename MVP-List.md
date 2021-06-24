@@ -10,9 +10,9 @@ Ravebrite is an Eventbrite clone where users will be able to search and register
 * Users can sign up, log in, and logout
 * Users can preview the site using a demo account
 * Users will be able to access the following features once signed in:
- * Register for events
- * Create events
- * Bookmark events
+*  * Register for events
+*  * Create events
+*  * Bookmark events
 3. Events (07/07/21 - 07/08/21, 2 day)
 4. Registration / Tickets (07/09/21 / 07/12/21, 2 day)
 5. Categories (07/13/21 - 07/14/21, 2 day)
