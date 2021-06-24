@@ -34,8 +34,8 @@ Ravebrite is an Eventbrite clone where users will be able to search and register
 
 # Bonus
 
-Bonus: Google Maps integration
+Google Maps integration
 * Users will be able to see the geographical location of their event on Google Maps
 
-Bonus: Search
+Search
 * Users will be able to search for events by event name, location, category, etc.
