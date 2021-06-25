@@ -13,10 +13,10 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-has_many: :events
-has_many: :bookmarks
-has_many: :registrations
-has_many: :bookmarked_events
+> has_many: :events
+> has_many: :bookmarks
+> has_many: :registrations
+> has_many: :bookmarked_events
 
 ## Event
 
@@ -35,8 +35,8 @@ has_many: :bookmarked_events
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-belongs_to: :host
-has_many: :attendees/registrations
+> belongs_to: :host
+> has_many: :attendees/registrations
 
 ## Registration/Tickets (Joins)
 
@@ -48,8 +48,8 @@ has_many: :attendees/registrations
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-belongs_to: :ticket_owner
-belongs_to: :event
+> belongs_to: :ticket_owner
+> belongs_to: :event
 
 ## Bookmarks
 
@@ -62,5 +62,5 @@ belongs_to: :event
 | updated_at  | datetime  | not null                       |
 
 
-belongs_to: :user
-belongs_to: :event
+> belongs_to: :user
+> belongs_to: :event
