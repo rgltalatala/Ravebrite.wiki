@@ -14,11 +14,8 @@
 | updated_at      | datetime  | not null                  |
 
 has_many: :events  
-
 has_many: :bookmarks  
-
 has_many: :registrations  
-
 has_many: :bookmarked_events  
 
 
@@ -40,7 +37,6 @@ has_many: :bookmarked_events
 | updated_at  | datetime  | not null                       |
 
 belongs_to: :host  
-
 has_many: :attendees/registrations  
 
 
@@ -55,9 +51,7 @@ has_many: :attendees/registrations
 | updated_at  | datetime  | not null                       |
 
 belongs_to: :ticket_owner  
-
 belongs_to: :event  
-
 
 ## Bookmarks
 
@@ -70,5 +64,4 @@ belongs_to: :event
 | updated_at  | datetime  | not null                       |
 
 belongs_to: :user  
-
 belongs_to: :event  
