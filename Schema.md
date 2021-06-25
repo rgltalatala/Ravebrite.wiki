@@ -1,6 +1,6 @@
 # Database Schema
 
-## Name
+## User
 
 | Column Name     | Data Type | Details                   |
 |-|-|-|
@@ -13,6 +13,11 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+has_many: :events
+has_many: :bookmarks
+has_many: :registrations
+has_many: :bookmarked_events
+
 ## Event
 
 | Column Name | Data Type | Details                        |
@@ -22,6 +27,7 @@
 | title       | string    | not null                       |
 | description | string    | not null                       |
 | location    | string    | not null                       |
+| category    | string    | not null                       |
 | start_date  | date      | not null                       |
 | end_date    | date      | not null                       |
 | start_time  | time      | not null                       |
@@ -29,7 +35,10 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## Registration/Tickets
+belongs_to: :host
+has_many: :attendees/registrations
+
+## Registration/Tickets (Joins)
 
 | Column Name | Data Type | Details                        |
 |-|-|-|
@@ -38,6 +47,9 @@
 | event_id    | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+belongs_to: :ticket_owner
+belongs_to: :event
 
 ## Bookmarks
 
@@ -48,3 +60,7 @@
 | event_id    | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+
+belongs_to: :user
+belongs_to: :event
