@@ -1,4 +1,4 @@
-````json`
+```json`
 `{`
 `entities: {`
 `events: {`
@@ -44,4 +44,4 @@
 `},`
 `session: {currentUserId: 1}`
 `}`
-`````
+```
