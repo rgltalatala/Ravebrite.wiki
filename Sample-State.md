@@ -50,4 +50,5 @@
           },
        session: {currentUserId: 1}
       }
+}
 ```
