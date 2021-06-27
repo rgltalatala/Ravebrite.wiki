@@ -1,4 +1,4 @@
-
+```json
 {
 entities: {
 events: {
@@ -50,3 +50,4 @@ eventForm: ["Event title cannot be blank", "Event venue cannot be blank", "Event
 },
 session: {currentUserId: 1}
 }
+```
