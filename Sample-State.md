@@ -33,7 +33,13 @@ id : 1,
 email : "info@madeevent.com",
 fname : "Made",
 lname : "Event"
-}
+}, 
+2 : {
+id : 2,
+email : "phillipanschutz@goldenvoice.com",
+fname : "Phillip",
+lname : "Anschutz"
+}, 
 },
 ui : {
 loading: true / false
