@@ -1,4 +1,4 @@
-```json
+```
 entities: {
     events: {
         1: {
