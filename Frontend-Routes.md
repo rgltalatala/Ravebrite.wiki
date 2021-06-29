@@ -18,7 +18,7 @@ The following routes, defined in App, will render components between NavBar and 
     * SignInForm
 * /categories - page displaying various event categories
     * EventsSortedByCategory
-* /users/:userId
+* /users/:userId - page displaying currently logged in user's profile along with their registered events, bookmarked events, and hosted events
     * UserProfilePage
     * RegisteredEvents
     * BookmarkedEvents
