@@ -18,14 +18,14 @@ The following routes, defined in App, will render components between NavBar and 
     * SignInForm
 * /categories - page displaying various event categories
     * EventsSortedByCategory
-* /users/:userId - page displaying currently logged in user's profile along with their registered events, bookmarked events, and hosted events
+* /users/:userId - page displaying logged in user's profile along with their registered, bookmarked, and hosted events
     * UserProfilePage
     * RegisteredEvents
     * BookmarkedEvents
     * HostedEvents
-* /events/create
+* /events/create - page to create event
     * EventForm
-* /events/:eventId
+* /events/:eventId - Page displaying event and its details
     * EventShowPage
-* /events/:eventId/edit
+* /events/:eventId/edit - redirects user to Event Form with prefilled event data
     * EventForm
