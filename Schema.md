@@ -39,7 +39,8 @@ has_many: :bookmarked_events (through bookmarks)
 | updated_at  | datetime  | not null                       |
 
 belongs_to: :host  
-has_many: :attendees/registrations  
+has_many: :registrations
+has_many: :attendees (through registrations)  
 
 
 ## Registration/Tickets (Joins)
@@ -52,7 +53,7 @@ has_many: :attendees/registrations
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-belongs_to: :ticket_owner  
+belongs_to: :attendee
 belongs_to: :event  
 
 ## Bookmarks
