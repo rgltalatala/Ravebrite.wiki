@@ -13,10 +13,12 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-has_many: :events  
+has_many: :hosted_events  
 has_many: :bookmarks  
-has_many: :registrations  
-has_many: :bookmarked_events  
+has_many: :registrations
+has_many: :registered_events (through registrations) 
+has_many: :bookmarks 
+has_many: :bookmarked_events (through bookmarks)
 
 
 ## Event
