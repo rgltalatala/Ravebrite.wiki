@@ -41,7 +41,8 @@ entities: {
         }
     }
 ui: {
-    loading: true / false
+    loading: true / false,
+    modals: ["event sign up/sign in", "user sign up/sign in"]
     },
 errors: {
     login: ["Invalid username/password combination],
