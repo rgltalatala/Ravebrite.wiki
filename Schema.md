@@ -15,10 +15,10 @@
 
 has_many: :hosted_events  
 has_many: :bookmarks  
-has_many: :registrations
-has_many: :registered_events (through registrations) 
-has_many: :bookmarks 
-has_many: :bookmarked_events (through bookmarks)
+has_many: :registrations  
+has_many: :registered_events (through registrations)  
+has_many: :bookmarks  
+has_many: :bookmarked_events (through bookmarks)  
 
 
 ## Event
@@ -39,7 +39,7 @@ has_many: :bookmarked_events (through bookmarks)
 | updated_at  | datetime  | not null                       |
 
 belongs_to: :host  
-has_many: :registrations
+has_many: :registrations  
 has_many: :attendees (through registrations)  
 
 
@@ -53,7 +53,7 @@ has_many: :attendees (through registrations)
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-belongs_to: :attendee
+belongs_to: :attendee  
 belongs_to: :event  
 
 ## Bookmarks
