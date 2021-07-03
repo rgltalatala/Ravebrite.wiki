@@ -3,9 +3,14 @@ Components will be organized as follows:
 * Root
     * App
         * Navbar
-            * Categories, Location
+            * Categories
+                * Festivals
+                * Shows and Concerts
+                * By Genre
+            * Location
         * Main Component 
             * Events Index
+                * EventsIndexItem
         * Footer
 
 The following routes, defined in App, will render components between NavBar and Footer.
